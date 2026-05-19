@@ -1,2 +1,2 @@
-# DreamTech
-this is my first repositry
+Portfolio website
+This is my first repositry
